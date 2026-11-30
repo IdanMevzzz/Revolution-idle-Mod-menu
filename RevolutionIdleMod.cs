@@ -47,6 +47,8 @@ namespace RevolutionIdleMod
                 try { var dd = GetDD(); if (dd != null) dd.BuyAllAnimals(); } catch {}
             if (GUI.Button(new Rect(20, 340, 200, 30), "Speed x10"))
                 try { var dd = GetDD(); if (dd != null) dd.ChangeGameSpeed(10f); } catch {}
+            if (GUI.Button(new Rect(20, 140, 200, 30), "AddTimeFlux"))
+                try { var dd = GetDD(); if (dd != null) dd.AddTimeFlux(99999999999); } catch {}
         }
 
         private DisplayDebug GetDD()
